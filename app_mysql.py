@@ -5,16 +5,13 @@
 и поддержкой пула соединений, SSL/TLS и транзакций
 """
 
-from flask import Flask, render_template, request, jsonify
-from flask_cors import CORS
-import os
-import random
-import json
-from typing import Optional, Dict, Any
 import logging
 
+from flask import Flask, render_template, request, jsonify
+from flask_cors import CORS
+
 from db_config import get_db_connection, get_db_transaction, test_connection
-from models import Question, GameState, OpenedCell, Score, Player, init_database
+from models import Question, init_database
 
 app = Flask(__name__)
 CORS(app)  # Enable CORS for all routes
@@ -389,7 +386,6 @@ def reset_players():
         logger.error(f"Error resetting players: {e}")
         return jsonify({'error': 'Database operation failed'}), 500
 
-import config
 
 @app.route('/api/config', methods=['GET'])
 def get_config():

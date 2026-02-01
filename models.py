@@ -3,13 +3,13 @@ SQLAlchemy ORM models for the LaLaGame application.
 These models can be shared across multiple applications accessing the same database.
 """
 
-from sqlalchemy import create_engine, Column, Integer, String, Text, DateTime, ForeignKey
-from sqlalchemy.ext.declarative import declarative_base
-from sqlalchemy.orm import sessionmaker, relationship
-from sqlalchemy.sql import func
-from datetime import datetime
 import os
+
 from dotenv import load_dotenv
+from sqlalchemy import create_engine, Column, Integer, String, Text, DateTime
+from sqlalchemy.ext.declarative import declarative_base
+from sqlalchemy.orm import sessionmaker
+from sqlalchemy.sql import func
 
 # Load environment variables
 load_dotenv()

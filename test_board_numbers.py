@@ -2,10 +2,11 @@
 """
 Test script to verify that the game board displays numbers 1 to 80 and no other symbols
 """
-import requests
-import json
-import time
 import random
+import time
+
+import requests
+
 
 def test_game_board_numbers():
     """Test that the game board contains numbers 1-80 and no other symbols"""
@@ -19,7 +20,7 @@ def test_game_board_numbers():
     print(f"Using session ID: {session_id}")
     
     # Initialize the game
-    init_response = requests.post('http://localhost:5555/api/init_game', 
+    init_response = requests.post('http://localhost:5555/api/init_game',
                                  json={'session_id': session_id})
     print(f"Game initialization status: {init_response.status_code}")
     

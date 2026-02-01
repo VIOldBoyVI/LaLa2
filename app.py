@@ -3,13 +3,11 @@
 ЛА-ЛА-ГЕЙМ - Викторина с элементами караоке
 Основное Flask-приложение с улучшенной архитектурой
 """
+import sqlite3
+from typing import Optional
+
 from flask import Flask, render_template, request, jsonify
 from flask_cors import CORS
-import sqlite3
-import os
-import random
-import json
-from typing import Optional, Dict, Any
 
 app = Flask(__name__)
 CORS(app)  # Enable CORS for all routes
@@ -441,9 +439,6 @@ def reset_players():
     conn.close()
     
     return jsonify({'status': 'success'})
-
-
-import config
 
 
 @app.route('/api/config', methods=['GET'])

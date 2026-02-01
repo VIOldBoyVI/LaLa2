@@ -3,10 +3,11 @@
 Тестирование интеграции с MySQL базой данных
 """
 
-import os
 from dotenv import load_dotenv
+
 from db_config import test_connection, get_db_connection, get_db_transaction
 from models import init_database, Question, get_session
+
 
 def test_basic_connection():
     """Тест базового подключения к базе данных"""

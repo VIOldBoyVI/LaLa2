@@ -8,9 +8,9 @@
 2. При нажатии на зеленую кнопку обновления доски игровое поле также устанавливается в начальное состояние
 """
 
-import requests
-import json
 from urllib.parse import urljoin
+
+import requests
 
 BASE_URL = "http://localhost:8080"
 
@@ -33,7 +33,7 @@ def test_game_initialization():
     print("\nТест: Инициализация игры")
     try:
         session_id = "test_session_123"
-        response = requests.post(urljoin(BASE_URL, "/api/init_game"), 
+        response = requests.post(urljoin(BASE_URL, "/api/init_game"),
                                 json={"session_id": session_id})
         game_data = response.json()
         print(f"  Данные игры: {game_data}")

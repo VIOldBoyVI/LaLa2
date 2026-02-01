@@ -4,14 +4,30 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0a61d717-2ea4-41d1-855a-2a5c2005d78b" name="Changes" comment="" />
+    <list default="true" id="0a61d717-2ea4-41d1-855a-2a5c2005d78b" name="Changes" comment="2.1">
+      <change beforePath="$PROJECT_DIR$/app.py" beforeDir="false" afterPath="$PROJECT_DIR$/app.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app_mysql.py" beforeDir="false" afterPath="$PROJECT_DIR$/app_mysql.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/db_config.py" beforeDir="false" afterPath="$PROJECT_DIR$/db_config.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/final_verification.py" beforeDir="false" afterPath="$PROJECT_DIR$/final_verification.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/models.py" beforeDir="false" afterPath="$PROJECT_DIR$/models.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test_board_numbers.py" beforeDir="false" afterPath="$PROJECT_DIR$/test_board_numbers.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test_board_reset.py" beforeDir="false" afterPath="$PROJECT_DIR$/test_board_reset.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test_functionality.py" beforeDir="false" afterPath="$PROJECT_DIR$/test_functionality.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test_mysql_integration.py" beforeDir="false" afterPath="$PROJECT_DIR$/test_mysql_integration.py" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="Git.Settings">
+    <option name="PREVIOUS_COMMIT_AUTHORS">
+      <list>
+        <option value="vi" />
+      </list>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="SIGN_OFF_COMMIT" value="true" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 7
@@ -25,10 +41,12 @@
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "Python.run.executor": "Run",
+    "Python.test_board_numbers.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "com.google.cloudcode.ide_session_index": "20260201_0005",
     "git-widget-placeholder": "main",
+    "run.code.analysis.last.selected.profile": "aDefault",
     "settings.editor.selected.configurable": "preferences.keymap"
   }
 }]]></component>
@@ -47,6 +65,20 @@
       <option name="presentableId" value="Default" />
       <updated>1769968171065</updated>
     </task>
+    <task id="LOCAL-00001" summary="2.1">
+      <option name="closed" value="true" />
+      <created>1769973964098</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1769973964099</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="CHECK_CODE_SMELLS_BEFORE_PROJECT_COMMIT" value="true" />
+    <MESSAGE value="2.1" />
+    <option name="LAST_COMMIT_MESSAGE" value="2.1" />
   </component>
 </project>

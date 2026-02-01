@@ -7,9 +7,9 @@
 - 10% ячеек случайно заполнены символами из SYMBOLS из config.py
 """
 
-import requests
-import json
 from urllib.parse import urljoin
+
+import requests
 
 BASE_URL = "http://localhost:8080"
 
@@ -21,7 +21,7 @@ def test_board_initialization_and_reset():
     
     # Инициализируем игру
     try:
-        response = requests.post(urljoin(BASE_URL, "/api/init_game"), 
+        response = requests.post(urljoin(BASE_URL, "/api/init_game"),
                                 json={"session_id": session_id})
         game_data = response.json()
         print(f"  Игра инициализирована: {game_data}")
@@ -44,7 +44,7 @@ def test_board_initialization_and_reset():
     try:
         for row in range(2):  # Открываем первые 2 строки
             for col in range(2):  # Открываем первые 2 столбца
-                response = requests.post(urljoin(BASE_URL, "/api/mark_cell_opened"), 
+                response = requests.post(urljoin(BASE_URL, "/api/mark_cell_opened"),
                                        json={
                                            "session_id": session_id,
                                            "round_num": 1,

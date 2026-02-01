@@ -3,13 +3,12 @@ Database configuration module for secure MySQL connections with SSL/TLS support
 and connection pooling for shared database access.
 """
 
+import logging
 import os
+from contextlib import contextmanager
+
 from dotenv import load_dotenv
 from mysql.connector import pooling
-from mysql.connector.constants import ClientFlag
-import mysql.connector
-from contextlib import contextmanager
-import logging
 
 # Load environment variables
 load_dotenv()

@@ -2,10 +2,10 @@
 """
 Final verification script to confirm the game board displays numbers 1 to 80 and no other symbols
 """
-import requests
-import json
 import time
-import random
+
+import requests
+
 
 def verify_game_board():
     """Final verification that the game board displays numbers 1 to 80 exclusively"""
@@ -68,7 +68,7 @@ def verify_game_board():
     print(f"Using session ID: {session_id}")
     
     # Initialize game
-    init_response = requests.post('http://localhost:5555/api/init_game', 
+    init_response = requests.post('http://localhost:5555/api/init_game',
                                  json={'session_id': session_id})
     if init_response.status_code != 200:
         print("❌ FAILED: Could not initialize game")
@@ -76,7 +76,7 @@ def verify_game_board():
     print("✓ Game initialized successfully")
     
     # Get a question to verify the system works
-    question_response = requests.post('http://localhost:5555/api/get_question', 
+    question_response = requests.post('http://localhost:5555/api/get_question',
                                      json={'session_id': session_id, 'round_num': 1})
     if question_response.status_code != 200:
         print("❌ FAILED: Could not get question")
